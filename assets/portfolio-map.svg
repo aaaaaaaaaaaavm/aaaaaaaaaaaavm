@@ -1,59 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160">
-<rect width="1600" height="1160" fill="#07111b"/>
-<text x="72" y="76" fill="#38d6e8" font-family="Inter,Segoe UI,sans-serif" font-size="24" font-weight="700" text-anchor="start">AVM · ENGINEERING PORTFOLIO</text>
-<text x="72" y="120" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="33" font-weight="650" text-anchor="start">One flagship, two adjacent systems, nine focused tools.</text>
-<text x="72" y="158" fill="#8fa7ba" font-family="Inter,Segoe UI,sans-serif" font-size="19" font-weight="400" text-anchor="start">The hierarchy is deliberate: VOLLEY remains the main body of work.</text>
-<rect x="72" y="214" width="858" height="478" rx="18" fill="#0c1d2a" stroke="#38d6e8"/>
-<text x="108" y="266" fill="#38d6e8" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="700" text-anchor="start">FLAGSHIP</text>
-<text x="108" y="326" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="48" font-weight="750" text-anchor="start">VOLLEY</text>
-<text x="108" y="374" fill="#8fa7ba" font-family="Inter,Segoe UI,sans-serif" font-size="24" font-weight="400" text-anchor="start">programmable CubeSat deployment</text>
-<text x="108" y="424" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="20" font-weight="600" text-anchor="start">ACR1 · twelve 3U · modeled 1–3 m/s</text>
-<text x="108" y="464" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="600" text-anchor="start">source-pinned studies · CAD · retained alternatives</text>
-<text x="108" y="528" fill="#38d6e8" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">Engineering record</text>
-<text x="108" y="562" fill="#8fa7ba" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="400" text-anchor="start">calculations · CAD · failures · decisions · provenance</text>
-<rect x="108" y="610" width="220" height="48" rx="12" fill="#091720" stroke="#24536a"/>
-<text x="218" y="641" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="650" text-anchor="middle">VOLLEY-paper</text>
-<rect x="344" y="610" width="220" height="48" rx="12" fill="#091720" stroke="#24536a"/>
-<text x="454" y="641" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="650" text-anchor="middle">VOLLEY-thesis</text>
-<rect x="580" y="610" width="220" height="48" rx="12" fill="#091720" stroke="#24536a"/>
-<text x="690" y="641" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="650" text-anchor="middle">VOLLEY-lab</text>
-<rect x="974" y="214" width="550" height="220" rx="18" fill="#0c1d2a" stroke="#9b8cff"/>
-<text x="1006" y="258" fill="#9b8cff" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">SIBLING SYSTEM</text>
-<text x="1006" y="304" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="31" font-weight="750" text-anchor="start">BOLLEY</text>
-<text x="1006" y="344" fill="#8fa7ba" font-family="Inter,Segoe UI,sans-serif" font-size="20" font-weight="400" text-anchor="start">passive spacecraft interface</text>
-<text x="1006" y="386" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="550" text-anchor="start">opposite premise · same evidence discipline</text>
-<rect x="974" y="472" width="550" height="220" rx="18" fill="#0c1d2a" stroke="#ffb454"/>
-<text x="1006" y="516" fill="#ffb454" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">ADJACENT SYSTEM</text>
-<text x="1006" y="562" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="31" font-weight="750" text-anchor="start">GATEWAYCX</text>
-<text x="1006" y="602" fill="#8fa7ba" font-family="Inter,Segoe UI,sans-serif" font-size="20" font-weight="400" text-anchor="start">one Internet across Earth and Moon</text>
-<text x="1006" y="644" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="550" text-anchor="start">regional architecture · vendor-neutral bearers</text>
-<text x="72" y="748" fill="#61d6a3" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="700" text-anchor="start">FOCUSED, REUSABLE EXTRACTIONS</text>
-<rect x="72" y="780" width="456" height="82" rx="14" fill="#091720" stroke="#38d6e8"/>
-<text x="94" y="813" fill="#38d6e8" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">PULSED MOTOR LAB</text>
-<text x="94" y="840" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">force · stroke · source</text>
-<rect x="568" y="780" width="456" height="82" rx="14" fill="#091720" stroke="#9b8cff"/>
-<text x="590" y="813" fill="#9b8cff" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">ORBITAL TRADE</text>
-<text x="590" y="840" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">impulse · recoil · attitude</text>
-<rect x="1064" y="780" width="456" height="82" rx="14" fill="#091720" stroke="#61d6a3"/>
-<text x="1086" y="813" fill="#61d6a3" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">EVIDENCE TOOLKIT</text>
-<text x="1086" y="840" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">links · JSON · hashes</text>
-<rect x="72" y="884" width="456" height="82" rx="14" fill="#091720" stroke="#38d6e8"/>
-<text x="94" y="917" fill="#38d6e8" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">CONSTRAINT FLOOR</text>
-<text x="94" y="944" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">requirements · additive bounds</text>
-<rect x="568" y="884" width="456" height="82" rx="14" fill="#091720" stroke="#ffb454"/>
-<text x="590" y="917" fill="#ffb454" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">CAD EVIDENCE</text>
-<text x="590" y="944" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">parameters · artifacts · hashes</text>
-<rect x="1064" y="884" width="456" height="82" rx="14" fill="#091720" stroke="#9b8cff"/>
-<text x="1086" y="917" fill="#9b8cff" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">SEPARATION DYNAMICS</text>
-<text x="1086" y="944" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">impulse · tip-off · internal mass</text>
-<rect x="72" y="988" width="456" height="82" rx="14" fill="#091720" stroke="#ffb454"/>
-<text x="94" y="1021" fill="#ffb454" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">BEARER SDK</text>
-<text x="94" y="1048" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">contract · receipt · conformance</text>
-<rect x="568" y="988" width="456" height="82" rx="14" fill="#091720" stroke="#61d6a3"/>
-<text x="590" y="1021" fill="#61d6a3" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">DISRUPTION LAB</text>
-<text x="590" y="1048" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">contacts · wait · forward</text>
-<rect x="1064" y="988" width="456" height="82" rx="14" fill="#091720" stroke="#38d6e8"/>
-<text x="1086" y="1021" fill="#38d6e8" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="start">RUN REGISTRY</text>
-<text x="1086" y="1048" fill="#e8f0f7" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="550" text-anchor="start">content IDs · claims · lineage</text>
-<text x="1494" y="1138" fill="#8fa7ba" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="650" text-anchor="end">PUBLIC REPOSITORIES · BOUNDARIES AND PROVENANCE KEPT EXPLICIT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+<rect width="1200" height="500" rx="20" fill="#0c1722"/>
+<text x="48" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="700" fill="#f3f7fa">Adityavardhan Mishra</text>
+<text x="48" y="105" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#a6bacb">Mechanical engineering · Actuation · Computational design</text>
+<rect x="48" y="150" width="520" height="286" rx="14" fill="#142635" stroke="#48b8c9"/>
+<text x="76" y="190" fill="#48b8c9" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">INDEPENDENT RESEARCH</text>
+<text x="76" y="243" fill="#f3f7fa" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">VOLLEY</text>
+<text x="76" y="283" fill="#d6e3ed" font-family="Segoe UI,Arial,sans-serif" font-size="20">Commanded CubeSat deployment</text>
+<text x="76" y="326" fill="#a6bacb" font-family="Segoe UI,Arial,sans-serif" font-size="18">Requirements · trade studies · CAD</text>
+<text x="76" y="358" fill="#a6bacb" font-family="Segoe UI,Arial,sans-serif" font-size="18">Numerical models · evidence discipline</text>
+<text x="76" y="403" fill="#48b8c9" font-family="Segoe UI,Arial,sans-serif" font-size="17">Academic computational research</text>
+<rect x="600" y="150" width="552" height="134" rx="14" fill="#142635" stroke="#869ac4"/>
+<text x="628" y="188" fill="#b5bff1" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">CURRENT ENGINEERING WORK</text>
+<text x="628" y="226" fill="#f3f7fa" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">AgniKul Cosmos</text>
+<text x="628" y="255" fill="#a6bacb" font-family="Segoe UI,Arial,sans-serif" font-size="18">Structures (Metallic Design) · Actuation studies</text>
+<rect x="600" y="304" width="552" height="132" rx="14" fill="#142635" stroke="#64c69e"/>
+<text x="628" y="344" fill="#64c69e" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">REUSABLE SOFTWARE</text>
+<text x="628" y="385" fill="#f3f7fa" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">Engineering Methods</text>
+<text x="628" y="414" fill="#a6bacb" font-family="Segoe UI,Arial,sans-serif" font-size="18">Generic tools · source code · test cases</text>
 </svg>

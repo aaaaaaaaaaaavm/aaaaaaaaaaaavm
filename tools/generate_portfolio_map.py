@@ -1,60 +1,11 @@
-"""Generate the profile repository map. VOLLEY is deliberately dominant."""
-from html import escape
+"""Generate the non-confidential engineering portfolio graphic."""
 from pathlib import Path
 
-ROOT=Path(__file__).resolve().parents[1]
-BG,PANEL,INK,MUTED="#07111b","#0c1d2a","#e8f0f7","#8fa7ba"
-CYAN,VIOLET,AMBER,GREEN="#38d6e8","#9b8cff","#ffb454","#61d6a3"
+ROOT = Path(__file__).resolve().parents[1]
+SVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"500\" viewBox=\"0 0 1200 500\">\n<rect width=\"1200\" height=\"500\" rx=\"20\" fill=\"#0c1722\"/>\n<text x=\"48\" y=\"68\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#f3f7fa\">Adityavardhan Mishra</text>\n<text x=\"48\" y=\"105\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"20\" fill=\"#a6bacb\">Mechanical engineering · Actuation · Computational design</text>\n<rect x=\"48\" y=\"150\" width=\"520\" height=\"286\" rx=\"14\" fill=\"#142635\" stroke=\"#48b8c9\"/>\n<text x=\"76\" y=\"190\" fill=\"#48b8c9\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"16\" font-weight=\"700\">INDEPENDENT RESEARCH</text>\n<text x=\"76\" y=\"243\" fill=\"#f3f7fa\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"42\" font-weight=\"700\">VOLLEY</text>\n<text x=\"76\" y=\"283\" fill=\"#d6e3ed\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"20\">Commanded CubeSat deployment</text>\n<text x=\"76\" y=\"326\" fill=\"#a6bacb\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"18\">Requirements · trade studies · CAD</text>\n<text x=\"76\" y=\"358\" fill=\"#a6bacb\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"18\">Numerical models · evidence discipline</text>\n<text x=\"76\" y=\"403\" fill=\"#48b8c9\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"17\">Academic computational research</text>\n<rect x=\"600\" y=\"150\" width=\"552\" height=\"134\" rx=\"14\" fill=\"#142635\" stroke=\"#869ac4\"/>\n<text x=\"628\" y=\"188\" fill=\"#b5bff1\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"16\" font-weight=\"700\">CURRENT ENGINEERING WORK</text>\n<text x=\"628\" y=\"226\" fill=\"#f3f7fa\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"25\" font-weight=\"700\">AgniKul Cosmos</text>\n<text x=\"628\" y=\"255\" fill=\"#a6bacb\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"18\">Structures (Metallic Design) · Actuation studies</text>\n<rect x=\"600\" y=\"304\" width=\"552\" height=\"132\" rx=\"14\" fill=\"#142635\" stroke=\"#64c69e\"/>\n<text x=\"628\" y=\"344\" fill=\"#64c69e\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"16\" font-weight=\"700\">REUSABLE SOFTWARE</text>\n<text x=\"628\" y=\"385\" fill=\"#f3f7fa\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"25\" font-weight=\"700\">Engineering Methods</text>\n<text x=\"628\" y=\"414\" fill=\"#a6bacb\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"18\">Generic tools · source code · test cases</text>\n</svg>\n"
 
-def txt(x,y,value,size,colour=INK,weight=400,anchor="start"):
-    return f'<text x="{x}" y="{y}" fill="{colour}" font-family="Inter,Segoe UI,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{escape(value)}</text>'
-
-def box(x,y,w,h,stroke="#17384b",fill=PANEL,radius=18):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{fill}" stroke="{stroke}"/>'
-
-def render():
-    out=['<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160">',
-         f'<rect width="1600" height="1160" fill="{BG}"/>',
-         txt(72,76,"AVM · ENGINEERING PORTFOLIO",24,CYAN,700),
-         txt(72,120,"One flagship, two adjacent systems, nine focused tools.",33,INK,650),
-         txt(72,158,"The hierarchy is deliberate: VOLLEY remains the main body of work.",19,MUTED),
-         box(72,214,858,478,stroke=CYAN),
-         txt(108,266,"FLAGSHIP",15,CYAN,700),txt(108,326,"VOLLEY",48,INK,750),
-         txt(108,374,"programmable CubeSat deployment",24,MUTED),
-         txt(108,424,"ACR1 · twelve 3U · modeled 1–3 m/s",20,INK,600),
-         txt(108,464,"source-pinned studies · CAD · retained alternatives",18,INK,600),
-         txt(108,528,"Engineering record",14,CYAN,700),
-         txt(108,562,"calculations · CAD · failures · decisions · provenance",18,MUTED)]
-    for x,label in [(108,"VOLLEY-paper"),(344,"VOLLEY-thesis"),(580,"VOLLEY-lab")]:
-        out += [box(x,610,220,48,stroke="#24536a",fill="#091720",radius=12),txt(x+110,641,label,15,INK,650,"middle")]
-    out += [box(974,214,550,220,stroke=VIOLET),txt(1006,258,"SIBLING SYSTEM",14,VIOLET,700),
-            txt(1006,304,"BOLLEY",31,INK,750),txt(1006,344,"passive spacecraft interface",20,MUTED),
-            txt(1006,386,"opposite premise · same evidence discipline",17,INK,550),
-            box(974,472,550,220,stroke=AMBER),txt(1006,516,"ADJACENT SYSTEM",14,AMBER,700),
-            txt(1006,562,"GATEWAYCX",31,INK,750),txt(1006,602,"one Internet across Earth and Moon",20,MUTED),
-            txt(1006,644,"regional architecture · vendor-neutral bearers",17,INK,550),
-            txt(72,748,"FOCUSED, REUSABLE EXTRACTIONS",16,GREEN,700)]
-    tools=[
-      ("PULSED MOTOR LAB","force · stroke · source",CYAN),
-      ("ORBITAL TRADE","impulse · recoil · attitude",VIOLET),
-      ("EVIDENCE TOOLKIT","links · JSON · hashes",GREEN),
-      ("CONSTRAINT FLOOR","requirements · additive bounds",CYAN),
-      ("CAD EVIDENCE","parameters · artifacts · hashes",AMBER),
-      ("SEPARATION DYNAMICS","impulse · tip-off · internal mass",VIOLET),
-      ("BEARER SDK","contract · receipt · conformance",AMBER),
-      ("DISRUPTION LAB","contacts · wait · forward",GREEN),
-      ("RUN REGISTRY","content IDs · claims · lineage",CYAN)]
-    for i,(title,subtitle,colour) in enumerate(tools):
-        row,col=divmod(i,3); x=72+col*496; y=780+row*104
-        out += [box(x,y,456,82,stroke=colour,fill="#091720",radius=14),
-                txt(x+22,y+33,title,14,colour,700),txt(x+22,y+60,subtitle,15,INK,550)]
-    out += [txt(1494,1138,"PUBLIC REPOSITORIES · BOUNDARIES AND PROVENANCE KEPT EXPLICIT",15,MUTED,650,"end"),"</svg>"]
-    return "\n".join(out)+"\n"
-
-def main():
-    output=ROOT/"assets"/"portfolio-map.svg"
-    output.parent.mkdir(parents=True,exist_ok=True)
-    output.write_text(render(),encoding="utf-8")
-    print(output.relative_to(ROOT))
-
-if __name__=="__main__": main()
+if __name__ == "__main__":
+    destination = ROOT / "assets" / "portfolio-map.svg"
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(SVG, encoding="utf-8")
+    print(destination.relative_to(ROOT))
